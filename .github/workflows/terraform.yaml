@@ -14,11 +14,14 @@ jobs:
         with:
           terraform_version: 1.12.2  
       - name: Terraform Init
+        working-directory: ./Day-1/PROJECT-ec2-instance-creation
         run: 
           terraform init
       - name: Terraform Plan
+        working-directory: ./Day-1/PROJECT-ec2-instance-creation
         run: 
           terraform plan
       - name:  Terraform Apply
+        working-directory: ./Day-1/PROJECT-ec2-instance-creation
         run: 
           terraform apply -auto-approve 
